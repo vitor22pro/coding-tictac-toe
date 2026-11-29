@@ -19,7 +19,7 @@ git clone URL_DO_REPOSITORIO
 cd coding-tictac-toe
 npm install
 npm run dev      # abre o jogo em http://localhost:5173
-npm test         # executa os testes da lógica do jogo
+npm test         # executa os testes da lógica do jogo em outro terminal
 ```
 
 ## Como jogar
@@ -41,11 +41,11 @@ src/
 <!-- PREENCHER com os nomes reais. Mínimo: 1 Scrum Master, 2 Desenvolvedores, 2 Testadores. -->
 | Integrante | Papel | Contribuições |
 |------------|-------|---------------|
-| _[nome]_ | Scrum Master | _[o que fez]_ |
-| _[nome]_ | Desenvolvedor | _[o que fez]_ |
-| _[nome]_ | Desenvolvedor | _[o que fez]_ |
-| _[nome]_ | Testador | _[o que fez]_ |
-| _[nome]_ | Testador | _[o que fez]_ |
+| Vitor Alves| Scrum Master | coordenação e documentação |
+| Lucas Jaques | Desenvolvedor |desenvolveu boa parte do projeto|
+| João Pedro | Desenvolvedor | desenvolveu parte do projeto|
+| Rodrigo Santana | Testador | teste |
+| Anderson Matias | Testador | teste |
 
 ## Processo Git
 <!-- Ajustar para refletir o que a equipe realmente fez. -->
