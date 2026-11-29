@@ -75,4 +75,5 @@ Testes automatizados (`npm test`, `src/utils/calculateWinner.test.js`): 4 testes
 **Defeitos encontrados:** _nenhum registrado até agora_ (descrever problema, passos para reproduzir e se foi corrigido).
 
 ## Capturas de tela
-_Adicionar imagens do jogo em andamento e do estado de vitória (pasta `docs/`)._
+<img width="629" height="374" alt="image" src="https://github.com/user-attachments/assets/4e49e8e7-5cc3-48d5-9951-baea292f6b81" />,  <img width="827" height="425" alt="image" src="https://github.com/user-attachments/assets/03639904-1144-4761-b59d-c931793f8f84" />
+
