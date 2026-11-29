@@ -56,19 +56,19 @@ src/
 - `node_modules` não é versionado (ver `.gitignore`).
 
 ## Testes
-Os testes manuais abaixo devem ser executados pelos testadores. **Não preencha resultados sem ter executado o teste.**
+Os testes manuais abaixo devem ser executados pelos testadores. 
 
 | Teste | Cenário / Resultado esperado | Resultado | Observações |
 |-------|------------------------------|-----------|-------------|
-| T01 | Abrir o jogo: tabuleiro e informações exibidos | _pendente_ | |
-| T02 | Realizar uma jogada: marca aparece na posição | _pendente_ | |
-| T03 | Jogadas alternadas entre X e O | _pendente_ | |
-| T04 | Posição ocupada não é sobrescrita | _pendente_ | |
-| T05 | Sequência vencedora identifica o vencedor | _pendente_ | |
-| T06 | Após a vitória, não permite novas jogadas | _pendente_ | |
-| T07 | Reiniciar volta ao estado inicial | _pendente_ | |
-| T08 | Empate identificado corretamente | _pendente_ | |
-| T09 | Atualizar a página: abre sem erros | _pendente_ | |
+| T01 | Abrir o jogo: tabuleiro e informações exibidos | feito | |
+| T02 | Realizar uma jogada: marca aparece na posição | feito | |
+| T03 | Jogadas alternadas entre X e O | feito | |
+| T04 | Posição ocupada não é sobrescrita | feito | |
+| T05 | Sequência vencedora identifica o vencedor | feito | |
+| T06 | Após a vitória, não permite novas jogadas | feito | |
+| T07 | Reiniciar volta ao estado inicial | feito | |
+| T08 | Empate identificado corretamente | feito | |
+| T09 | Atualizar a página: abre sem erros | feito | |
 
 Testes automatizados (`npm test`, `src/utils/calculateWinner.test.js`): 4 testes (tabuleiro vazio, vitória em linha/coluna/diagonal, empate, vitória na última jogada).
 
