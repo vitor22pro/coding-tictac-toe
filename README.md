@@ -15,7 +15,7 @@ Recursos: tabuleiro com nove posições, alternância entre X e O, bloqueio de j
 Requisitos: Node.js 18 ou superior e npm.
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone (https://github.com/vitor22pro/coding-tictac-toe.git)
 cd coding-tictac-toe
 npm install
 npm run dev      # abre o jogo em http://localhost:5173
